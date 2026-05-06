@@ -1,0 +1,68 @@
+{
+  "tournament_winner": "Random Forest",
+  "winner_macro_f1": 0.8579,
+  "winner_accuracy": 0.9436,
+  "gb_classifier_f1": 0.8418,
+  "gb_classifier_acc": 0.9744,
+  "gb_cost_mae_inr": 586.96,
+  "rf_cost_mae_inr": 550.15,
+  "dataset_clean": 972,
+  "dataset_raw": 972,
+  "unknown_discarded": 14,
+  "signal_to_noise_pct": 100.0,
+  "num_fault_classes": 7,
+  "fault_classes": [
+    "backlight",
+    "eht",
+    "motherboard",
+    "panel",
+    "powersupply",
+    "speaker",
+    "unknown"
+  ],
+  "tfidf_params": {
+    "max_features": 2000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "stop_words": null
+  },
+  "classifier_results": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.9435897435897436,
+      "Macro F1": 0.8579100671508338,
+      "CV F1": 0.8648753786432606
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.9743589743589743,
+      "Macro F1": 0.8418396707427355,
+      "CV F1": 0.8584356350456218
+    },
+    {
+      "Model": "SVM",
+      "Accuracy": 0.9333333333333333,
+      "Macro F1": 0.8512240704593629,
+      "CV F1": 0.8472950412006922
+    },
+    {
+      "Model": "Logistic Reg",
+      "Accuracy": 0.9384615384615385,
+      "Macro F1": 0.8540032679738563,
+      "CV F1": 0.8308101171501029
+    }
+  ],
+  "regressor_results": [
+    {
+      "Model": "Gradient Boosting",
+      "MAE": 586.9550750807786
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 550.1470669812636
+    }
+  ],
+  "clamping_note": "Price clamped to +-40% of historical median per (fault, size-bracket). Referred to as 'Domain-Constrained Inference' in paper."
+}
