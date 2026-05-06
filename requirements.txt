@@ -2,3 +2,10 @@ streamlit
 pandas
 numpy
 plotly
+scikit-learn
+requests
+openpyxl
+reportlab
+deep-translatorgit add requirements.txt
+git commit -m "fix: add missing dependencies"
+git push origin master
