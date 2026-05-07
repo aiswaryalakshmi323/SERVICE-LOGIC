@@ -569,7 +569,9 @@ with tab2:
         (c1, tl("Total Cases"),        f"{len(df_plot):,}",                  "#a1a1aa"),
         (c2, tl("Avg Repair Cost"),    f"₹{int(df_plot['cost'].mean()):,}",  "#a1a1aa"),
         (c3, tl("Most Common Fault"),  mode_fault,                           "#a1a1aa"),
-        (c4, tl("Success Rate"),       "98.6%",                              "#4ade80"),
+        (c4, tl("Success Rate"),
+            f"{df_plot['repair_success'].mean():.1%}" if "repair_success" in df_plot.columns else "N/A",
+            "#4ade80"),
     ]:
         with col:
             st.markdown(

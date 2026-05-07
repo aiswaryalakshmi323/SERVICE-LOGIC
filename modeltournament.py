@@ -62,7 +62,7 @@ FAULT_KEYWORDS = {
     "backlight":   ["backlight","dim","bright","dark","no light","black screen","full backlight","velicham"],
     "panel":       ["panel","screen","display","lvds","blue screen","crack","line","vara","rekha"],
     "motherboard": ["motherboard","logic board","restart","logo","stuck","hanging","software","ram"],
-    "speaker":     ["sound","audio","speaker","voice","volume","no sound","shabdam","awaj"],
+    "sound":       ["sound","audio","speaker","voice","volume","no sound","shabdam","awaj"],
     "eht":         ["eht","eht cap"],
 }
 
