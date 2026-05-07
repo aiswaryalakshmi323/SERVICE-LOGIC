@@ -17,7 +17,7 @@
     "motherboard",
     "panel",
     "powersupply",
-    "speaker",
+    "sound",
     "unknown"
   ],
   "tfidf_params": {
